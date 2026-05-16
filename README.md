@@ -1,6 +1,6 @@
-# Abolitus Whitepaper
+# Project Abolitus
 
-Abolitus is a browser-first AI roleplay client built around one rule: the server should never need plaintext to do its job.
+[Abolitus](https://abolitus.com/) is a browser-first AI roleplay client built around one rule: the server should never need plaintext to do its job.
 
 This repository explains the product in plain language. It is meant to answer what stays local, what can sync, what premium unlocks, and what the backend can and cannot see.
 
